@@ -14,7 +14,7 @@ An interactive e-commerce analytics dashboard built using Python, Pandas, Plotly
 
 ## Overview
 
-This project transforms Brazilian e-commerce data into meaningful business insights through interactive visualizations, key performance indicators (KPIs), and analytical reports.
+An interactive e-commerce analytics dashboard built using Python, Pandas, Plotly, and Streamlit to analyze sales performance, customer behavior, delivery operations, payment trends, and customer satisfaction.
 
 ## Features
 
@@ -47,7 +47,7 @@ The dataset includes customer, order, product, seller, payment, review, and geol
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/wd369018/Olist-E-Commerce-Analytics-Dashboard.git
+git clone https://github.com/dipikaparmar2401-hash/Olist--E-Commerce-Analytics-Dashboard.git
 ```
 
 **2. Navigate to the project directory**
