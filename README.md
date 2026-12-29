@@ -7,9 +7,7 @@ An interactive e-commerce analytics dashboard built using Python, Pandas, Plotly
     <img src="https://img.shields.io/badge/Live_Dashboard-Open_App-blue?style=for-the-badge" alt="Live Dashboard">
   </a>
   &nbsp;
-  <a href="https://github.com/wd369018/Olist-E-Commerce-Analytics-Dashboard">
-    <img src="https://img.shields.io/badge/GitHub-View_Repository-black?style=for-the-badge&logo=github" alt="GitHub Repository">
-  </a>
+  <
 </p>
 
 ## Overview
