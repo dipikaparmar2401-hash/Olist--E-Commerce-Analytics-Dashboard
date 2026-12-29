@@ -7,7 +7,7 @@ An interactive e-commerce analytics dashboard built using Python, Pandas, Plotly
     <img src="https://img.shields.io/badge/Live_Dashboard-Open_App-blue?style=for-the-badge" alt="Live Dashboard">
   </a>
   &nbsp;
-  <
+  
 </p>
 
 ## Overview
